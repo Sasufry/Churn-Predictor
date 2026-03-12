@@ -169,5 +169,5 @@ streamlit run app.py
 
 ## Author
 
-Aarush Prabhakar
+Aarush Prabhakar </br>
 Machine Learning & Data Analytics Project
