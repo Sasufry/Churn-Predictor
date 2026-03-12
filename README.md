@@ -169,5 +169,5 @@ streamlit run app.py
 
 ## Author
 
-Ragini Kalra  
+Aarush Prabhakar
 Machine Learning & Data Analytics Project
